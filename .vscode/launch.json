@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Flutter: Chrome (fixed localhost:5000)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "args": [
+        "-d",
+        "chrome",
+        "--web-hostname",
+        "127.0.0.1",
+        "--web-port",
+        "5000"
+      ]
+    }
+  ]
+}
